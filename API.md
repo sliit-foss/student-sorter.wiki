@@ -1,0 +1,1 @@
+## This covers all of the API endpoints for the application
